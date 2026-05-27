@@ -1,0 +1,8 @@
+{
+  "name": "Elevate - Pro Platform Engineering Hub",
+  "description": "An elite academy platform to crack your first DevOps role and transition to Platform Engineering. Features 35 projects, interview guides, and a custom subscription model.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
